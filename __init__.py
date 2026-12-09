@@ -5,7 +5,7 @@ from __future__ import annotations
 from typing import Any
 
 if __package__:
-    from .provider import ContextDevWebSearchProvider
+    from .provider import ContextDevWebSearchProvider  # type: ignore[import-not-found]
 else:
     from provider import ContextDevWebSearchProvider  # type: ignore[import-not-found,no-redef]
 

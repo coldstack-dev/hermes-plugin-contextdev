@@ -9,7 +9,8 @@ target-version = "py39"
 select = ["E", "F", "I", "B", "UP"]
 
 [tool.mypy]
-python_version = "3.9"
+python_version = "3.11"
+explicit_package_bases = true
 strict = true
 warn_unused_ignores = false
 
