@@ -1,0 +1,17 @@
+# Tooling configuration for hermes-plugin-contextdev.
+# Installed directly by Hermes Agent v1.0+ from Git (`hermes plugins install <git-url>`).
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.mypy]
+python_version = "3.9"
+strict = true
+warn_unused_ignores = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
