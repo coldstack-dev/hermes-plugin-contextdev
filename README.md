@@ -2,19 +2,19 @@
 
 **Context.dev** web search and clean Markdown extraction backend plugin for **Hermes Agent `v1.0.0+`**.
 
-- **Zero mandatory dependencies** — uses Python's standard library only (no extra pip packages required).
-- **Works keyless once selected** — supports Context.dev's keyless `POST /v1/web/search` and `POST /v1/web/scrape` endpoints with zero API key once `contextdev` is selected as your web backend.
-- **Full API key support** — set `CONTEXT_DEV_API_KEY` for higher quotas and production reliability.
-- **Drop-in Hermes `v1.0.0` backend** — implements `WebSearchProvider` (`search` + `extract`), respects Hermes' website policy, URL safety checks, interruption signals, and multi-profile secret scoping.
+- **Zero mandatory dependencies**: uses Python's standard library only (no extra pip packages required).
+- **Works keyless once selected**: supports Context.dev's keyless `POST /v1/web/search` and `POST /v1/web/scrape` endpoints with zero API key once `contextdev` is selected as your web backend.
+- **Full API key support**: set `CONTEXT_DEV_API_KEY` for higher quotas and production reliability.
+- **Drop-in Hermes `v1.0.0` backend**: implements `WebSearchProvider` (`search` + `extract`), respects Hermes' website policy, URL safety checks, interruption signals, and multi-profile secret scoping.
 
 ---
 
 ## Install in Hermes Agent `v1.0.0+`
 
-Install via Git (published repo or local Git checkout):
+Install from GitHub or from a local Git checkout:
 
 ```bash
-# Install from GitHub once published:
+# Install from GitHub:
 hermes plugins install https://github.com/ColdStack-dev/hermes-plugin-contextdev
 
 # Or install from a local Git checkout (must use a file:// URL):
@@ -60,9 +60,9 @@ Optional: set `CONTEXT_DEV_BASE_URL` to route through an HTTPS Context.dev gatew
 ```bash
 pytest -q tests/test_provider.py
 ruff check .
-mypy --strict --python-version 3.9 --namespace-packages --explicit-package-bases provider.py tests/test_provider.py
+mypy --strict --python-version 3.11 --namespace-packages --explicit-package-bases provider.py tests/test_provider.py
 ```
 
 ## License
 
-Apache-2.0 — Copyright 2026 Coldstack LLC. See [LICENSE](LICENSE).
+Apache-2.0. Copyright 2026 Coldstack LLC. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
